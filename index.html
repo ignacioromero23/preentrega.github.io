@@ -7,15 +7,24 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"
       rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <header>
-      <h1>Productos destacados</h1>
-      <p>Este es un ecommerce de distintos productos</p>
+    <header class="header">
+      <div class="header-content">
+        <h1>Productos destacados</h1>
+        <p>Este es un ecommerce de distintos productos</p>
+      </div>
 
       <nav>
         <ul>
@@ -24,98 +33,43 @@
           <li><a href="#">Productos</a></li>
           <li><a href="#">Servicios</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono">
+              <i class="fas fa-shopping-cart"></i>
+              <span id="contador-carrito">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main-container">
       <section class="productos">
         <h2>Nuestros Productos Destacados</h2>
-
-        <div class="contenedor-tarjetas">
-          <article class="tarjeta-producto">
-            <img src="./imagenes/auriculares.jpg" alt="Es un auricular" />
-            <h3>Auriculares</h3>
-            <p class="descripcion-producto">
-              Auriculares inalambricos para poder escuchar música o clases
-              virtuales.
-            </p>
-            <p class="precio-producto">$36000</p>
-            <button class="btn-carrito">
-              <i class="fas fa-cart-plus"></i> Agregar al carrito
-            </button>
-          </article>
-
-          <article class="tarjeta-producto">
-            <img src="./imagenes/joysctickantiguo.jpg" alt="Joystick antiguo" />
-            <h3>Joystick Antiguo</h3>
-            <p class="descripcion-producto">
-              Este es un joystick antiguo apto para personas gamer.
-            </p>
-            <p class="precio-producto">$180000</p>
-            <button class="btn-carrito">
-              <i class="fas fa-cart-plus"></i> Agregar al carrito
-            </button>
-          </article>
-
-          <article class="tarjeta-producto">
-            <img src="./imagenes/mouserojo.jpg" alt="Mouse rojo" />
-            <h3>Mouse Rojo</h3>
-            <p class="descripcion-producto">
-              Este es un mouse inalambrico rojo, cómodo para usar en una
-              computadora
-            </p>
-            <p class="precio-producto">$75000</p>
-            <button class="btn-carrito">
-              <i class="fas fa-cart-plus"></i> Agregar al carrito
-            </button>
-          </article>
-
-          <article class="tarjeta-producto">
-            <img src="./imagenes/impresora.jpg" alt="impresora" />
-            <h3>Impresora</h3>
-            <p class="descripcion-producto">
-              Esta es una impresora laser, ideal para imprimir tus mejores
-              documentos
-            </p>
-            <p class="precio-producto">$200000</p>
-            <button class="btn-carrito">
-              <i class="fas fa-cart-plus"></i> Agregar al carrito
-            </button>
-          </article>
-        </div>
+        <div class="contenedor-tarjetas" id="productos-container"></div>
       </section>
     </main>
+
     <footer class="footer">
-           
-      <p>Esta pagina la diseñó Ignacio Martin Romero</p>
-           
+      <p>Esta página la diseñó Ignacio Martin Romero</p>
       <nav class="social-links">
-               
         <ul>
-                   
           <li>
             <a href="#"><i class="fab fa-instagram"></i></a>
           </li>
-                   
           <li>
             <a href="#"><i class="fab fa-tiktok"></i></a>
           </li>
-                   
           <li>
-            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
           </li>
-                 
         </ul>
-             
       </nav>
-         
-    </footer>
-
-    <footer>
       <p>
         &copy; 2025 Mi Estructura Web Básica. Todos los derechos reservados.
       </p>
     </footer>
+
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>

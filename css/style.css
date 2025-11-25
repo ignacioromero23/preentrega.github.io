@@ -249,6 +249,13 @@ header nav ul li a:hover {
   text-align: center;
 }
 
+.acciones-carrito {
+  display: flex; /* Habilitar Flexbox */
+  gap: 15px; /* Aplicar separación entre los botones */
+  margin-top: 25px; /* Separación de la lista de productos (opcional) */
+  /* ... otros estilos que ya tenga ... */
+}
+
 .footer-content {
   display: flex;
   justify-content: space-between;
